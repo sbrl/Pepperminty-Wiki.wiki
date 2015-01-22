@@ -3,7 +3,7 @@ Installation of Pepperminty Wiki is quite simple. All the steps you need to take
 
 ## Requirements
  - A webserver with PHP 5.4 or later (I haven't actually tested this though)
- - PHP Sessions - These are used to remember whether you have logged in or not.
+ - PHP Sessions - These are used to remember whether you have logged in or not. Informaiton about configuring PHP sessions can be found of the [PHP website](https://php.net/manual/en/session.installation.php).
 
 ## Getting the Code
 Pepperminty wiki runs from a single `php` file. This file is called `index.php` and can be obtained in 4 ways:
