@@ -62,7 +62,7 @@ Parameter | Method | Optional? | Default Value | Meaning
 failed    | GET    | Yes       | no            | Setting `failed` to `yes` causes a message to appear above the input boxes saying something along the lines of "Login Failed".
 
 ## checklogin
-Actually performs the login. Uses PHP sessions to remember whether you logged in or not. Once you are logged in, Pepperminty Wiki will remember you for 30 days, or until you log out.
+Actually performs the login. Uses PHP sessions to remember whether you logged in or not. Once you are logged in, Pepperminty Wiki will remember you for 30 days, or until you [log out](#logout).
 
 Parameter | Method | Optional? | Default Value | Meaning
 ----------|--------|-----------|---------------|--------------------
