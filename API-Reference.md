@@ -29,7 +29,7 @@ page      | GET    | Yes       | (set in the settings) | The name of the page yo
 content   | POST   | No        | n/a           | The new content of the page to save to disk.
 
 ## list
-Lists all the page on your wiki.
+Lists all the pages on your wiki.
 
 (no parameters may be used with this action)
 
@@ -38,5 +38,50 @@ Deletes a page. You must be logged into an admin account in order to use this ac
 
 Parameter | Method | Optional? | Default Value | Meaning
 ----------|--------|-----------|---------------|--------------------
-page      | GET    | Yes       | (set in the settings) | The name of the page you want to delete to.
-delete    | GET    | Yes       | n/a           | Set this to `yes` if you really want to delete a page. Otherwise, you get a confirmation page with a link that includes `delete=yes`.
+page      | GET    | Yes       | (set in the settings) | The name of the page you want to delete.
+delete    | GET    | Yes       | no            | Set this to `yes` if you really want to delete a page. Otherwise, you get a confirmation page with a link that includes `delete=yes`.
+
+## move
+Moves a page from one name to another. You must be logged into an admin account to use this action.
+
+Parameter | Method | Optional? | Default Value | Meaning
+----------|--------|-----------|---------------|--------------------
+page      | GET    | Yes       | (set in the settings) | The name of the page you want to move.
+new_name  | GET    | Yes       | n/a           | The new name for the page you want to move. Omitting this causes Pepperminty WIki to output a page that asks you for the new name.
+
+## help
+Gives you some help on how to use Pepperminty Wiki. Includes some basic instructions on how to navigate and edit, and also a quick markdown editing reference.
+
+(no parameters may be used with this action)
+
+## login
+Gives you a page that you can use to login.
+
+Parameter | Method | Optional? | Default Value | Meaning
+----------|--------|-----------|---------------|--------------------
+failed    | GET    | Yes       | no            | Setting `failed` to `yes` causes a message to appear above the input boxes saying something along the lines of "Login Failed".
+
+## checklogin
+Actually performs the login. Uses PHP sessions to remember whether you logged in or not. Once you are logged in, Pepperminty Wiki will remember you for 30 days, or until you log out.
+
+Parameter | Method | Optional? | Default Value | Meaning
+----------|--------|-----------|---------------|--------------------
+user      | POST   | No        | n/a           | Your username.
+pass      | POST   | No        | n/a           | Your password.
+
+## logout
+Causes Pepperminty Wiki to delete your session information, logging you out.
+
+(no parameters may be used with this action)
+
+## credits
+Gives you a page containing the Pepperminty Wiki credits.
+
+(no parameters may be used with this action)
+
+## hash
+Utility action that hashes a given string so you can set your password more easily. It is strongly recommended that if you use this action, you do so in an incognito or private browsing window so that your password is not present in your browsing history.
+
+Parameter | Method | Optional? | Default Value | Meaning
+----------|--------|-----------|---------------|--------------------
+string    | GET    | No        | n/a           | The string you want to hash.
