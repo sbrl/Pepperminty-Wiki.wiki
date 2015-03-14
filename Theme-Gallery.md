@@ -2,7 +2,7 @@
 Pepperminty Wiki is easily themeable. `sbrl` has created a few themes already. Anyone else who creates a theme can have it listed below.
 
 ## default
-![The default theme](//i.imgur.com/HYYaW4H.png)
+![](http://imgur.com/HYYaW4H.png)
 
 This is the default theme Pepperminty Wiki currently comes with.
 
@@ -18,7 +18,7 @@ th { text-align: left; }
 ```
 
 ## Simple Blue
-![Simple Blue theme](//i.imgur.com/U1HhGMU.png)
+![Simple Blue theme](http://i.imgur.com/U1HhGMU.png)
 
 A quick blue theme I put together to give people a choice of more than just one theme.
 
@@ -38,7 +38,7 @@ th { text-align: left; }
 ```
 
 ## Microsoft-esque
-![Microsoft-esque Theme](//i.imgur.com/KVxXs6u.png)
+![Microsoft-esque Theme](http://i.imgur.com/KVxXs6u.png)
 
 Another quick theme based on the Microsoft website.
 
