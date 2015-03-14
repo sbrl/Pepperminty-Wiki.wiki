@@ -54,6 +54,14 @@ Gives you some help on how to use Pepperminty Wiki. Includes some basic instruct
 
 (no parameters may be used with this action)
 
+## update
+Updates your wiki. Requesting this action without any parameters returns a webpage that you can use to update your wiki.
+
+Parameter | Method | Optional? | Default Value | Meaning
+----------|--------|-----------|---------------|--------------------
+do        | GET    | yes       | n/a           | Set this to `true` to actually go ahead and update the wiki.
+secret    | GET    | yes       | n/a           | Set this to the wiki's site secret in order to be allowed to update it.
+
 ## login
 Gives you a page that you can use to login.
 
